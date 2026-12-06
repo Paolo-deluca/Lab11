@@ -23,7 +23,7 @@ In questo laboratorio si richiede di sviluppare un’applicazione Python dotata 
 le connessioni tra le stazioni ferroviarie nel corso degli anni. I dati provengono dal database fornito, 
 denominato `rete_ferroviaria.sql`, che contiene le seguenti tabelle:
 
-- `stazione`: contiene le informazioni inerenti alle stazioni:
+- `tratta.py`: contiene le informazioni inerenti alle stazioni:
   - id
   - nome
   - localita
